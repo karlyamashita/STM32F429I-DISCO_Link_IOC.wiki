@@ -1,3 +1,7 @@
+### Current Software used
+* STM32CubeIDE 1.17.0
+* TouchGFX 4.24.1
+
 ### Linking the IOC file
 When TouchGFX generates code, it doesn't add the IOC file to the STM32CubeIDE project tree. Below is the instructions that will link the IOC file to the STM32CubeIDE project tree
 
