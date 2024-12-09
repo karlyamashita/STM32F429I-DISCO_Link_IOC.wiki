@@ -1,4 +1,5 @@
-### Linking the IOC file generated from TouchGFX to the STM32CubeIDE project tree.
+### Linking the IOC file
+When TouchGFX generates code, it doesn't add the IOC file to the STM32CubeIDE project tree. Below is the instructions that will link the IOC file to the STM32CubeIDE project tree
 
 * From STM32CubeIDE, go to File>Import
 
