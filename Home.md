@@ -67,6 +67,6 @@
 ### Multiple TouchGFX projects
 If you have multiple projects that use the same development board, you can't import the projects into STM32CubeIDE at the same time. The reason is because the projects use the same name, even when you created the project in TouchGFX with a different name. 
 
-Yeah, TouchGFX is lame that it doesn't use the name that you used but instead uses the Development board name. It's been over 3 years and ST still can't seem to fix this issue.
+Yeah, TouchGFX is lame that it doesn't use the name that you created the project with, but instead uses the Development board name. It's been over 4+ years and ST still can't seem to fix this issue.
 
 See this video that shows you how to rename the project to a usable name so you can have multiple instances of projects that use the same development board. https://youtu.be/AizWAlbU4Og?si=zFLwsbVpNUa0qTIo
