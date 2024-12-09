@@ -40,7 +40,9 @@
 
 
 ### When modifying the IOC
-You will get an warning due to FreeRTOS setting correctly set. Go to FreeRTOS->Advance
+* You will get an warning due to FreeRTOS setting correctly set. 
+
+* Go to FreeRTOS->Advance
 
 
 ![warning_USE_NEW_REENTRANT](https://github.com/user-attachments/assets/0bc8ca4d-836a-4b88-bdee-f3dc26b92e42)
