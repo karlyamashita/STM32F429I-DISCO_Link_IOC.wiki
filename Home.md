@@ -24,10 +24,19 @@
 
 ![no_ioc_projectTree](https://github.com/user-attachments/assets/cc0660e2-6082-47ac-bda6-d3ca845b54e4)
 
-* In Windows Explorer, go to the project
+* In Windows Explorer, go to the project folder and copy IOC file. 
+
+![copypasteioc](https://github.com/user-attachments/assets/855f92cc-4711-42bd-92b5-bb1e0ef1ca13)
+
+* If you try to open the file at this point, you will get an error. The reason is because the IOC file does not match the project name. The next step will fix the issue.
+
+
+
+* In the STM32CubeIDE, select the project and paste the IOC file. Then select the IOC file and right click to bring up context menu and rename. Be sure to rename the IOC file exactly the same as the project, paying attention to the hyphen/underscore characters.
 
 ![renaame_ioc](https://github.com/user-attachments/assets/cbcb8eee-0b3d-45b5-bcc1-bc876780bab7)
 
+* Now you should be able to double click the IOC file and it should open. 
 
 ![warning_USE_NEW_REENTRANT](https://github.com/user-attachments/assets/0bc8ca4d-836a-4b88-bdee-f3dc26b92e42)
 ![invalid_ioc](https://github.com/user-attachments/assets/c512d175-a516-4e7d-9119-e9b249d183d2)
