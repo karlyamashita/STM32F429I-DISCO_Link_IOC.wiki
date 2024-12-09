@@ -52,5 +52,10 @@
 
 ### Linking the TouchGFX file
 
+* Navigate to the TouchGFX folder. 
+
+![navigate totouchgfx file](https://github.com/user-attachments/assets/110b4a75-fc7d-4932-9feb-381eea2b1f8b)
+
+* Edit the file in a text editor. Rename the file to the same name as the IOC file that you previously renamed.
 
 
