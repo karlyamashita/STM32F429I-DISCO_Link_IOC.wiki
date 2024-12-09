@@ -40,9 +40,17 @@
 
 
 ### When modifying the IOC
-* You will get an warning due to FreeRTOS setting correctly set. 
-
-* Go to FreeRTOS->Advance
-
+* You will get an warning due to FreeRTOS setting correctly set. Click NO so we can fix it.
 
 ![warning_USE_NEW_REENTRANT](https://github.com/user-attachments/assets/0bc8ca4d-836a-4b88-bdee-f3dc26b92e42)
+
+* Go to FreeRTOS->Advance Settings. **Enable** USE_NEWLIB_REENTRANT 
+
+![freertos_USE_NEWLIB_REENTRANT](https://github.com/user-attachments/assets/e222ecd8-cf29-4a43-8ff0-0ea29a13b103)
+
+* Now you should be able generate code without any errors.
+
+### Linking the TouchGFX file
+
+
+
