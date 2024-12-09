@@ -57,7 +57,7 @@ When TouchGFX generates code, it doesn't add the IOC file to the STM32CubeIDE pr
 
 ![navigate totouchgfx file](https://github.com/user-attachments/assets/110b4a75-fc7d-4932-9feb-381eea2b1f8b)
 
-* Edit the file in a text editor. Rename the file to the same name as the IOC file that you previously renamed.
+* Edit the file in a text editor. Rename the file to the same name as the IOC file that you previously renamed. If you don't rename this line, TouchGFX will fail to generate code.
 
 ![rename_line60](https://github.com/user-attachments/assets/787da995-8fa4-4c44-8b4c-baf4830d24a5)
 
