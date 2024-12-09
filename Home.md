@@ -48,7 +48,7 @@
 
 ![freertos_USE_NEWLIB_REENTRANT](https://github.com/user-attachments/assets/e222ecd8-cf29-4a43-8ff0-0ea29a13b103)
 
-* Now you should be able generate code without any errors.
+* Now you should be able generate code without any warnings.
 
 ### Linking the TouchGFX file
 
